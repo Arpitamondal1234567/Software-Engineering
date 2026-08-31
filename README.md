@@ -1,2 +1,2 @@
 # Software-Engineering
-Colleage academic work and learning materials related to Software Enhineering
+Colleage academic work and learning materials related to Software Engineering
